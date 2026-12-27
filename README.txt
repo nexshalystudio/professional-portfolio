@@ -1,31 +1,19 @@
-NEXSHALY STUDIO — INTERACTIVE WEBSITE
-=====================================
+NEXSHALY STUDIO — BUSINESS WEBSITE
+=================================
 
-Files:
-- index.html
-- style.css
-- script.js
-- assets/nexshaly-logo.png
+A responsive studio website for local businesses in Attingal, Kerala and beyond.
 
-HOW TO USE
-1. Extract the ZIP.
-2. Upload all four items/folders to your website repository, keeping the assets folder structure.
-3. Commit changes to the main branch and wait for GitHub Pages to publish.
-4. Open your website and hard refresh (Ctrl+F5).
+FILES
+- index.html — page content and links
+- style.css — layout, colors and responsive styles
+- script.js — mobile navigation, package selection and WhatsApp contact form
+- assets/nexshaly-logo.png — studio logo and favicon
 
-FEATURES INCLUDED
-- Your uploaded Nexshaly Studio logo in the header, hero and favicon
-- Responsive dark neon cyan/blue/purple design
-- Mobile navigation menu
-- Interactive website idea generator
-- WhatsApp enquiry buttons with prefilled text
-- Demo project card linking to your Attingal Mobile Hub demo
-- Service cards and three pricing packages
-- Interactive FAQ accordion
-- Contact form that prepares a WhatsApp message
+PUBLISHING
+Keep the assets folder alongside the HTML, CSS and JavaScript files. Commit the files to the main branch and wait for GitHub Pages to publish. The site uses remote Unsplash photos for its sample imagery and Google Fonts for typography.
 
-IMPORTANT
-The contact form does not store or send information to a server. It opens WhatsApp with a prefilled message; the visitor must press Send.
-The idea generator is rule-based JavaScript, not an AI chatbot.
-The displayed package prices are the starting prices you supplied. Domain, paid hosting, bookings, payments, databases, extra pages and maintenance may cost extra.
-Keep the assets/nexshaly-logo.png path and folder name unchanged unless you update the HTML references.
+CONTACT FORM
+The form opens WhatsApp with the visitor's details and selected package filled in. It does not send or store a message by itself; the visitor reviews it and presses Send in WhatsApp.
+
+PRICING
+The displayed packages are marked as a limited-time offer. Extra pages, domains, paid hosting, payment or booking systems, and ongoing maintenance may add cost. Confirm the project scope and final price before work begins.
