@@ -196,3 +196,5 @@ h3 { margin-bottom: 8px; font-size: 1.23rem; }
   html { scroll-behavior: auto; }
   *, *::before, *::after { transition-duration: .01ms !important; }
 }
+
+.offer-badge{border-color:rgba(235,190,94,.34);background:rgba(235,190,94,.09);color:#efcc84}
